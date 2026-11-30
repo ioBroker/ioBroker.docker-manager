@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "docker-manager",
-    "version": "1.0.6",
+    "version": "1.0.7",
     "news": {
+      "1.0.7": {
+        "en": "The port of the Docker daemon (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)",
+        "de": "JS-Controller 8 listet den Port des Docker-Daemons (`native.port`) nicht mehr als Instanz-Port auf (`common.declareUsedResources: false`)",
+        "ru": "Порт демона Docker (`native.port`) больше не указан js-controller 8 как порт, используемый экземпляром (`common.declareUsedResources: false`)",
+        "pt": "A porta do daemon Docker (`native.port`) não é mais listada pelo js-controller 8 como a porta usada pela instância (`common.declareUsedResources: false`)",
+        "nl": "De poort van de Docker-daemon (`native.port`) wordt door js-controller 8 niet langer vermeld als poort die door de instantie wordt gebruikt (`common.declareUsedResources: false`)",
+        "fr": "Le port du démon Docker (« native.port ») n'est plus répertorié par js-controller 8 comme port utilisé par l'instance (« common.DeclarUsedResources : false »)",
+        "it": "La porta del demone Docker (native.port) non è più elencata da js-controller 8 come porta usata dall'istanza (common.declareUsedResources: false)",
+        "es": "El puerto del demonio Docker (`native.port`) ya no aparece en js-controller 8 como puerto utilizado por la instancia (`common.declareUsedResources: false`)",
+        "pl": "Port demona Dockera (`native.port`) nie jest już wymieniany przez js-controller 8 jako port używany przez instancję (`common.declareUsedResources: false ')",
+        "uk": "Порт фонової служби Docker (`native.port`) більше не вказано js-controller 8 як порт, який використовується екземпляром (`common.declareusedResources: false`)",
+        "zh-cn": "js-controller 8 不再将 Docker 守护程序（native.port）的端口列为实例使用的端口（`common.DeclareUsedResources': false）"
+      },
       "1.0.6": {
         "en": "Fixed adapter crash when showing image information on Docker Engine 29+ (containerd image store)\nA failing command no longer terminates the adapter",
         "de": "Adapterabsturz beim Anzeigen von Bilddaten auf Docker Engine 29+ (Containerd Image Store) behoben\nEin Fehlbefehl beendet den Adapter nicht mehr",
@@ -80,19 +93,6 @@
         "pl": "Aktualizacja pakietów",
         "uk": "Оновлені пакети",
         "zh-cn": "更新软件包"
-      },
-      "0.1.0": {
-        "en": "Added network tab",
-        "de": "Hinzufügen des Netzwerk-Tabellenreiters",
-        "ru": "Добавлена вкладка сети",
-        "pt": "Adicionada aba de rede",
-        "nl": "Toegevoegd netwerk-tabblad",
-        "fr": "Ajouté l'onglet réseau",
-        "it": "Aggiunta scheda di rete",
-        "es": "Añadida pestaña de red",
-        "pl": "Dodano zakładkę sieciową",
-        "uk": "Додано вкладку мережі",
-        "zh-cn": "添加了网络选项卡"
       }
     },
     "titleLang": {
