@@ -126,6 +126,7 @@
     ],
     "platform": "Javascript/Node.js",
     "mode": "daemon",
+    "declareUsedResources": false,
     "nogit": true,
     "loglevel": "info",
     "readme": "https://github.com/ioBroker/ioBroker.docker-manager/blob/master/README.md",

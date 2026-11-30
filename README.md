@@ -96,6 +96,10 @@ The adapter could use the Docker API to communicate with the Docker daemon on ot
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- (@GermanBluefox) The port of the Docker daemon (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)
+
 ### 1.0.6 (2026-11-23)
 
 - (@GermanBluefox) Fixed adapter crash when showing image information on Docker Engine 29+ (containerd image store)
