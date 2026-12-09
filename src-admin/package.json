@@ -9,7 +9,7 @@
         "@iobroker/plugin-docker": "^1.2.1",
         "@iobroker/type-detector": "^6.0.1",
         "@mui/icons-material": "^9.5.0",
-        "@mui/material": "^9.5.0",
+        "@mui/material": "^9.6.0",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.1.2",
