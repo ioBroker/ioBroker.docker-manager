@@ -38,6 +38,10 @@ import type {
 } from '@iobroker/plugin-docker';
 import type { DockerManagerAdapterConfig, GUIResponse, GUIResponseTerminal } from './types';
 
+function isModernTheme(theme: IobTheme): boolean {
+    return theme.name === 'modernLight' || theme.name === 'modernDark';
+}
+
 const styles: { [styleName: string]: any } = {
     tabContent: {
         padding: 10,
@@ -49,12 +53,13 @@ const styles: { [styleName: string]: any } = {
         height: 'calc(100% - 48px - 20px)',
         overflow: 'auto',
     },
-    selected: (theme: IobTheme): React.CSSProperties => ({
-        color: theme.palette.mode === 'dark' ? undefined : '#FFF !important',
-    }),
-    indicator: (theme: IobTheme): React.CSSProperties => ({
-        backgroundColor: theme.palette.mode === 'dark' ? theme.palette.secondary.main : '#FFF',
-    }),
+    // The modern themes have a white (paper) AppBar and color the active tab themselves.
+    selected: (theme: IobTheme): React.CSSProperties =>
+        isModernTheme(theme) ? {} : { color: theme.palette.mode === 'dark' ? undefined : '#FFF !important' },
+    indicator: (theme: IobTheme): React.CSSProperties =>
+        isModernTheme(theme)
+            ? {}
+            : { backgroundColor: theme.palette.mode === 'dark' ? theme.palette.secondary.main : '#FFF' },
 };
 
 import InfoTab from './Tabs/Info';
